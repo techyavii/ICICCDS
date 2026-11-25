@@ -119,6 +119,14 @@ const Committee = () => {
     {
       name: "Dr. Rohit Tanwar",
       affiliation: "Associate Professor, School of CSE, SMVD University, India"
+    },
+    {
+      name: "Avinash Reddy Pothu",
+      affiliation: "Citizens Bank, USA"
+    },
+    {
+      name: "Pratham Pravin Patkar",
+      affiliation: "Society for Science & the Public, USA"
     }
   ];
 
