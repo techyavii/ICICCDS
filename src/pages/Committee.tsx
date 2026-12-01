@@ -119,7 +119,10 @@ const Committee = () => {
     {
       name: "Dr. Rohit Tanwar",
       affiliation: "Associate Professor, School of CSE, SMVD University, India"
-    },
+    }
+  ];
+
+  const coPublicationChairs = [
     {
       name: "Avinash Reddy Pothu",
       affiliation: "Citizens Bank, USA"
@@ -346,6 +349,11 @@ const Committee = () => {
             <CommitteeSection
               title="Publication Chair(s)"
               members={publicationChairs}
+            />
+
+            <CommitteeSection
+              title="Co-Publication Chair(s)"
+              members={coPublicationChairs}
             />
 
             <CommitteeSection
