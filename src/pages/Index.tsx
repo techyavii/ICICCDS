@@ -21,6 +21,14 @@ const Index: React.FC = () => {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <section className="w-full bg-red-700 px-4 py-4 text-center text-white" aria-label="Paper registration closed notice">
+        <p className="font-graphik text-lg font-bold md:text-xl">
+          Paper Registration for ICICCDS 2027 is now officially CLOSED.
+        </p>
+        <p className="mt-1 font-graphik text-sm md:text-base">
+          Kindly note that paper registration is no longer being accepted. Please do not attempt to register your paper at this stage.
+        </p>
+      </section>
       <ImageCarousel images={carouselImages} />
       <IndexingSection />
       <About />
