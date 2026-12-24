@@ -29,8 +29,18 @@ const InvitedSpeakers = () => {
       profilePic: "invited-speakers/vivek_venkatesan.jpeg",
       country: "USA",
       city: "",
-    }
-  
+    },{
+  name: "Nagesh Pachava",
+  designation: "Sr. Lead Software Engineer",
+  company: "ADP Inc.",
+  profilePic: "invited-speakers/nagesh_pachava.jpeg",
+},
+{
+  name: "Dr. Renin Toms",
+  designation: "Cardiovascular Epidemiologist and Medical Statistician",
+  company: "University of the Sunshine Coast, Australia",
+  profilePic: "invited-speakers/renin_toms.png",
+}
 ];
 
   return (
