@@ -7,6 +7,11 @@ import { Button } from '@/components/ui/button';
 const Downloads = () => {
   const downloadItems = [
     {
+      name: 'License Form',
+      link: '/LTP_Form_ICICCDS2027.docx',
+      icon: <FileText className="mr-2" size={18} />
+    },
+    {
       name: 'Checklist',
       link: '/Checklist.pdf',
       icon: <FileText className="mr-2" size={18} />
